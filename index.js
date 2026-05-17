@@ -25,7 +25,7 @@
         var num1 = 55
         var num1 = 11
         console.log(num1);
-        //ans: 88
+        //ans: 66
 //8. Try redeclaring let variable and observe error
         //let a1 = 25
         //let a1 = 38
